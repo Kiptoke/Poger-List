@@ -77,4 +77,5 @@ PLAYLISTS = [
     "https://open.spotify.com/playlist/7hhFw0ctm0PBfdlfLwG2mZ?si=752b7173467443c5", # bbboger
     "https://open.spotify.com/playlist/4IQkoKxBM4gJdSgS1q9ODj?si=dc309a33f5514ff3", # estroger
     "https://open.spotify.com/playlist/5GAw688DNQ028oaKzmkR5A?si=8e18bd52e81d402c", # italian ass poger
+    "https://open.spotify.com/playlist/7DO091w0bC2Mi3rmVrxL1q?si=81aaf6fefbbc4f98", # you met me at a very poge time in my life
 ]
